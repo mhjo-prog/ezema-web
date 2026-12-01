@@ -284,7 +284,7 @@ async function handleRequest(req: VercelRequest, res: VercelResponse) {
     `<article style="max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.7">`,
     `<h1>${escapeHtml(data.title)}</h1>`,
     toParagraphs(data.content),
-    `<p><a href="/test">사상체질 무료 테스트 바로가기</a></p>`,
+    `<p><a href="/">사상체질 테스트 하러 가기 - 킵슬로우</a></p>`,
     relatedLinks ? `<ul>\n${relatedLinks}\n</ul>` : "",
     `</article>`,
   ].join("\n");
